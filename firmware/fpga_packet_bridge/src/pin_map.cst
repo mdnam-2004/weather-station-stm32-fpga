@@ -1,0 +1,25 @@
+// Tang Nano 9K (GW1NR-LV9QN88PC6/I5) pin constraints for fpga_packet_bridge
+
+// 27 MHz on-board oscillator
+IO_LOC "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// S1 button as reset, active low (1.8 V bank)
+IO_LOC "rst_n" 3;
+IO_PORT "rst_n" IO_TYPE=LVCMOS18 PULL_MODE=UP;
+
+// UART from the STM32 (PA2 / USART2_TX)
+IO_LOC "rx_from_stm32" 25;
+IO_PORT "rx_from_stm32" IO_TYPE=LVCMOS33 PULL_MODE=UP;
+
+// UART to the ESP32 (GPIO16 / RX2)
+IO_LOC "tx_to_esp32" 48;
+IO_PORT "tx_to_esp32" IO_TYPE=LVCMOS33 DRIVE=8;
+
+// On-board LEDs, active low (1.8 V bank)
+IO_LOC "led_n[0]" 10;
+IO_PORT "led_n[0]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led_n[1]" 11;
+IO_PORT "led_n[1]" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led_n[2]" 13;
+IO_PORT "led_n[2]" IO_TYPE=LVCMOS18 DRIVE=8;

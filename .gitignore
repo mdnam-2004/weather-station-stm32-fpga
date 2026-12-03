@@ -1,0 +1,33 @@
+# Secrets
+firmware/esp32_gateway/secrets.h
+
+# Keil MDK build output and user files
+firmware/stm32_sensor_node/Objects/
+firmware/stm32_sensor_node/Listings/
+firmware/stm32_sensor_node/RTE/
+*.uvguix.*
+*.scvd
+JLinkLog.txt
+
+# Gowin EDA build output
+firmware/fpga_packet_bridge/impl/
+*.gprj.user
+*.vvp
+*.vcd
+
+# Altium generated files
+hardware/pcb/History/
+hardware/pcb/__Previews/
+hardware/pcb/Project Logs*/
+*.PrjPcbStructure
+*.Cam
+*.LOG
+*.SchDocPreview
+*.PcbDocPreview
+
+# Python
+__pycache__/
+.venv/
+
+.vscode/
+.idea/

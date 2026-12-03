@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.png binary
+*.step binary
+*.stl binary
+*.xlsx binary
+*.PcbDoc binary
+*.SchDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.uvprojx text eol=crlf
+*.uvoptx text eol=crlf
+*.PrjPcb text eol=crlf
+*.OutJob text eol=crlf
+*.BomDoc text eol=crlf
+hardware/pcb/outputs/gerber/** binary

@@ -1,0 +1,23 @@
+Item,Designator,Description,Value / Part,Qty,Footprint,Notes
+1,U1,STM32F103C8 Blue Pill board,STM32F103C8T6,1,BLUEPILL_STM32F103C8 (2 x 1x20; 15.24 mm row pitch),PA0 MQ135; PA3 dust Vo; PA1 dust LED; PA4 DHT11; PA2 TX to FPGA pin 25
+2,U2,Sipeed Tang Nano 9K FPGA board,GW1NR-9,1,TANG_NANO_9K (2 x 1x24; 22.82 mm row pitch),Pin 25 from STM32; pin 48 to ESP32; mounted HDMI side up
+3,U3,ESP32 DevKit V1 (DOIT; 30 pin),ESP32-WROOM-32,1,ESP32_DEVKIT_V1_30P (2 x 1x15; 25.4 mm row pitch),TFT; warning LED; WiFi; RX2 = GPIO16
+4,J5,1.8 in SPI TFT display,ST7735S 128x160,1,TFT18_ST7735S_1x8,Pin order: LED SCK SDA A0 RESET CS GND VCC; powered from ESP32 3V3
+5,J2,DHT11 module socket,Female header 1x3 2.54 mm,1,MOD_DHT11_28x12,VCC (3V3 from STM32) DAT GND
+6,J3,MQ135 module socket,Female header 1x4 2.54 mm,1,MOD_MQ135_32x22,VCC (5 V) GND DO AO; DO unused
+7,J4,GP2Y1010 dust sensor connector,Male header 1x4 2.54 mm,1,HDR_DUST_1x4,VCC (5 V) GND AOUT ILED; ILED driven by PA1
+8,J1,Power input terminal,KF301-2P 5.08 mm,1,KF301_2P_5.08,5 V / 2 A adapter: pin 1 +5 V; pin 2 GND
+9,J6,Auxiliary 5 V header,Male header 1x2 2.54 mm,1,HDR_5V_1x2,Test point / auxiliary supply
+10,SW1,Power switch,SS12D00,1,SW_SS12D00,Pin 1 = 5 V in; pin 2 = +5 V out
+11,C1,Bulk capacitor,470 uF / 16 V,1,CP_RAD_D10_P5.0,Square pad = +
+12,C2,Decoupling capacitor,100 nF,1,C_DISC_P5.08,
+13,"R1, R9",LED resistor,330 Ohm 1/4 W,2,RES_AXIAL_P10.16,R1 power LED; R9 warning LED
+14,"R2, R3, R5, R6, R8",Resistor,10 kOhm 1/4 W,5,RES_AXIAL_P10.16,R2/R3 and R5/R6 ADC dividers; R8 DHT11 pull-up
+15,"R4, R7",Resistor,4.7 kOhm 1/4 W,2,RES_AXIAL_P10.16,Divider 10k / (10k + 4.7k) = 0.595 (5 V -> 2.98 V)
+16,D1,Power LED,Green 5 mm,1,LED_5MM_P2.54,Round pad = anode
+17,D2,Air quality warning LED,Red 5 mm,1,LED_5MM_P2.54,ESP32 GPIO4 -> R9 -> D2
+18,-,Female header 1x20 2.54 mm,,2,,Blue Pill socket
+19,-,Female header 1x24 2.54 mm,,2,,Tang Nano 9K socket
+20,-,Female header 1x15 2.54 mm,,2,,ESP32 DevKit socket
+21,-,Female header 1x8 2.54 mm,,1,,TFT socket
+22,-,Standoff + M3 screw,M3 x 10 mm,4,3.2 mm holes in the corners,Board mounting
